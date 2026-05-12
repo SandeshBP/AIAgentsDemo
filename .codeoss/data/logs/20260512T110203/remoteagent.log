@@ -1,0 +1,14 @@
+2026-05-12 11:02:03.412 [info] 
+
+
+
+
+2026-05-12 11:02:03.431 [info] Extension host agent started.
+2026-05-12 11:02:03.458 [info] Started initializing default profile extensions in extensions installation folder. file:///home/sandeshbplotlikar/.codeoss/extensions
+2026-05-12 11:02:03.500 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/sandeshbplotlikar/.codeoss/extensions
+2026-05-12 11:02:05.992 [info] [127.0.0.1][00122bc4][ManagementConnection] New connection established.
+2026-05-12 11:02:06.015 [info] [127.0.0.1][83702785][ExtensionHostConnection] New connection established.
+2026-05-12 11:02:08.325 [info] [127.0.0.1][83702785][ExtensionHostConnection] <1549> Launched Extension Host Process.
+2026-05-12 11:02:09.187 [info] [127.0.0.1][83702785][ExtensionHostConnection] <1549> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-05-12 11:31:57.659 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted

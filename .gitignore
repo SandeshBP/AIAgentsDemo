@@ -1,0 +1,30 @@
+# Environment variables (Secrets)
+.env
+.env.local
+
+# Google Cloud Shell & Cloud Code system files
+.cache/
+.cloudcode/
+.config/
+.bash_history
+.ssh/
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+bin/
+
+# Python Caches & Build Artifacts
+__pycache__/
+*.py[cod]
+*.class
+*.so
+build/
+dist/
+*.egg-info/
+
+# OS Specific files
+.DS_Store
+Thumbs.db
+.cache/

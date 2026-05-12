@@ -1,0 +1,46 @@
+2026-05-12 11:02:10.975 [info] Extension host with pid 1549 started
+2026-05-12 11:02:10.990 [info] Lock '/home/sandeshbplotlikar/.codeoss/data/User/workspaceStorage/5f175640/vscode.lock': Lock acquired.
+2026-05-12 11:02:11.309 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-05-12 11:02:11.310 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-05-12 11:02:11.507 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-05-12 11:02:11.600 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-05-12 11:02:11.601 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-05-12 11:02:13.851 [info] Eager extensions activated
+2026-05-12 11:02:13.852 [info] ExtensionService#_doActivateExtension EditorConfig.EditorConfig, startup: false, activationEvent: 'onStartupFinished'
+2026-05-12 11:02:13.853 [info] ExtensionService#_doActivateExtension google.cloud-shell, startup: false, activationEvent: 'onStartupFinished'
+2026-05-12 11:02:13.853 [info] ExtensionService#_doActivateExtension google.geminicodeassist, startup: false, activationEvent: 'onStartupFinished', root cause: googlecloudtools.cloudcode
+2026-05-12 11:02:13.854 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-05-12 11:02:13.855 [info] ExtensionService#_doActivateExtension google.gemini-cli-vscode-ide-companion, startup: false, activationEvent: 'onStartupFinished'
+2026-05-12 11:02:13.855 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-05-12 11:02:16.114 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-05-12 11:02:16.114 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-05-12 11:02:16.115 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-05-12 11:02:16.309 [info] ExtensionService#_doActivateExtension googlecloudtools.cloudcode, startup: false, activationEvent: 'onStartupFinished'
+2026-05-12 11:02:18.251 [error] onWillSaveTextDocument-listener from extension 'EditorConfig.EditorConfig' threw ERROR
+2026-05-12 11:02:18.260 [error] Error: timeout
+    at Timeout._onTimeout (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:144:123215)
+    at listOnTimeout (node:internal/timers:588:17)
+    at processTimers (node:internal/timers:523:7)
+2026-05-12 11:05:27.161 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-05-12 11:32:04.918 [error] Error: Failed to execute git
+    at t.Git._exec (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:155123)
+    at t.Git.exec (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:154246)
+    at V.exec (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:160929)
+    at V.getRemotesGit (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:186480)
+    at V.getRemotes (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:186212)
+    at async Promise.all (index 1)
+    at $._updateModelState (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:798544)
+    at $.updateModelState (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:798367)
+    at $.run (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:795364)
+    at $.status (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:770172)
+2026-05-12 11:32:04.931 [error] Error: Failed to execute git
+    at t.Git._exec (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:155123)
+    at t.Git.exec (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:154246)
+    at V.exec (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:160929)
+    at V.getRemotesGit (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:186480)
+    at V.getRemotes (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:186212)
+    at async Promise.all (index 1)
+    at $._updateModelState (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:798544)
+    at $.updateModelState (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:798367)
+    at $.run (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:795364)
+    at $.status (/google/devshell/editor/code-oss-for-cloud-shell/extensions/git/dist/main.js:2:770172)
